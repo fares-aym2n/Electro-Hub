@@ -33,7 +33,7 @@
     "seed:remaining-reviews": "npm run build && node dist/db/seed-remaining-reviews.js"
   },
   "dependencies": {
-    "@nestjs-modules/mailer": "^1.8.1",
+    "@nestjs-modules/mailer": "^4.0.0",
     "@nestjs/cache-manager": "^12.0.5",
     "@nestjs/common": "^11.0.0",
     "@nestjs/config": "^4.0.0",
