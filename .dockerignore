@@ -1,0 +1,25 @@
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules
+
+# Build output
+dist
+
+# Git
+.git
+.gitignore
+
+# Tests
+coverage
+
+# Logs
+*.log
+
+# Editor
+.vscode
+.idea

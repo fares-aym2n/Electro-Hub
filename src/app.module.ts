@@ -24,6 +24,7 @@ import { CartModule } from './cart/cart.module';
 import { OrderModule } from './order/order.module';
 import { StripeModule } from './stripe/stripe.module';
 import { StripeWebhookModule } from './stripe/stripe-webhook.module';
+import { CacheModule } from '@nestjs/cache-manager';
 
 @Module({
   controllers: [AppController],
@@ -54,6 +55,7 @@ import { StripeWebhookModule } from './stripe/stripe-webhook.module';
           : '.env',
     }),
 
+    CacheModule.register({ isGlobal: true, ttl: 60 * 1000 * 5 }),
     OrderModule,
     StripeWebhookModule,
     StripeModule,
